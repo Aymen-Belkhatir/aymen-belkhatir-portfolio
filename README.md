@@ -27,4 +27,4 @@ A modern, responsive personal developer portfolio showcasing my full-stack web d
 ## 🚀 Run Locally
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Aymen-belkhatir/aymen-portfolio.git](https://github.com/Aymen-belkhatir/aymen-portfolio.git)
+   git clone [https://github.com/Aymen-belkhatir/aymen-belkhatir-portfolio.git](https://github.com/Aymen-belkhatir/aymen-belkhatir-portfolio.git)
